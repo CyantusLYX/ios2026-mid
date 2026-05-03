@@ -27,6 +27,8 @@
 		1A56F5532FA2769F0099D938 /* cyantus' cycling computer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "cyantus' cycling computer.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		1A56F5622FA276A10099D938 /* cyantus' cycling computerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "cyantus' cycling computerTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		1A56F56C2FA276A10099D938 /* cyantus' cycling computerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "cyantus' cycling computerUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		1AC2DB7E2FA7F1D600959253 /* pitfall.xcode.gpx */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = pitfall.xcode.gpx; sourceTree = "<group>"; };
+		1AC2DB7F2FA7F4F000959253 /* pitfall.xcode.gpx */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = pitfall.xcode.gpx; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -75,6 +77,8 @@
 		1A56F54A2FA2769F0099D938 = {
 			isa = PBXGroup;
 			children = (
+				1AC2DB7E2FA7F1D600959253 /* pitfall.xcode.gpx */,
+				1AC2DB7F2FA7F4F000959253 /* pitfall.xcode.gpx */,
 				1A56F5552FA2769F0099D938 /* cyantus' cycling computer */,
 				1A56F5652FA276A10099D938 /* cyantus' cycling computerTests */,
 				1A56F56F2FA276A10099D938 /* cyantus' cycling computerUITests */,
@@ -322,7 +326,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -380,7 +384,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
@@ -400,6 +404,7 @@
 				DEVELOPMENT_TEAM = M6C68NXUAG;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "cyantus' cycling computer uses your location to show ride speed, distance, and route information.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -432,6 +437,7 @@
 				DEVELOPMENT_TEAM = M6C68NXUAG;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "cyantus' cycling computer uses your location to show ride speed, distance, and route information.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;

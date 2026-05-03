@@ -1,0 +1,756 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="simplify_gpx_for_xcode.py">
+  <metadata>
+    <name>pitfall</name>
+  </metadata>
+  <wpt lat="25.059110" lon="121.512469">
+    <ele>13.95</ele>
+    <time>2026-04-30T00:37:30Z</time>
+    <name>pitfall 001</name>
+  </wpt>
+  <wpt lat="25.059279" lon="121.514139">
+    <ele>9.05</ele>
+    <time>2026-04-30T00:38:00Z</time>
+    <name>pitfall 002</name>
+  </wpt>
+  <wpt lat="25.059951" lon="121.516513">
+    <ele>4.7</ele>
+    <time>2026-04-30T00:38:45Z</time>
+    <name>pitfall 003</name>
+  </wpt>
+  <wpt lat="25.060113" lon="121.517303">
+    <ele>5.42</ele>
+    <time>2026-04-30T00:39:00Z</time>
+    <name>pitfall 004</name>
+  </wpt>
+  <wpt lat="25.062144" lon="121.517708">
+    <ele>12.31</ele>
+    <time>2026-04-30T00:39:41Z</time>
+    <name>pitfall 005</name>
+  </wpt>
+  <wpt lat="25.062801" lon="121.518037">
+    <ele>10.77</ele>
+    <time>2026-04-30T00:39:55Z</time>
+    <name>pitfall 006</name>
+  </wpt>
+  <wpt lat="25.064079" lon="121.519242">
+    <ele>12.13</ele>
+    <time>2026-04-30T00:40:29Z</time>
+    <name>pitfall 007</name>
+  </wpt>
+  <wpt lat="25.065160" lon="121.519309">
+    <ele>10.75</ele>
+    <time>2026-04-30T00:40:51Z</time>
+    <name>pitfall 008</name>
+  </wpt>
+  <wpt lat="25.066545" lon="121.519569">
+    <ele>8.01</ele>
+    <time>2026-04-30T00:41:19Z</time>
+    <name>pitfall 009</name>
+  </wpt>
+  <wpt lat="25.067308" lon="121.519668">
+    <ele>9.21</ele>
+    <time>2026-04-30T00:41:34Z</time>
+    <name>pitfall 010</name>
+  </wpt>
+  <wpt lat="25.069153" lon="121.519885">
+    <ele>8.89</ele>
+    <time>2026-04-30T00:42:11Z</time>
+    <name>pitfall 011</name>
+  </wpt>
+  <wpt lat="25.069852" lon="121.519855">
+    <ele>8.53</ele>
+    <time>2026-04-30T00:42:25Z</time>
+    <name>pitfall 012</name>
+  </wpt>
+  <wpt lat="25.070624" lon="121.520254">
+    <ele>8.47</ele>
+    <time>2026-04-30T00:42:42Z</time>
+    <name>pitfall 013</name>
+  </wpt>
+  <wpt lat="25.071742" lon="121.520372">
+    <ele>8.89</ele>
+    <time>2026-04-30T00:43:04Z</time>
+    <name>pitfall 014</name>
+  </wpt>
+  <wpt lat="25.073131" lon="121.520494">
+    <ele>8.9</ele>
+    <time>2026-04-30T00:43:32Z</time>
+    <name>pitfall 015</name>
+  </wpt>
+  <wpt lat="25.074828" lon="121.521168">
+    <ele>10.58</ele>
+    <time>2026-04-30T00:44:08Z</time>
+    <name>pitfall 016</name>
+  </wpt>
+  <wpt lat="25.075227" lon="121.520226">
+    <ele>10.8</ele>
+    <time>2026-04-30T00:44:27Z</time>
+    <name>pitfall 017</name>
+  </wpt>
+  <wpt lat="25.078977" lon="121.521565">
+    <ele>11.82</ele>
+    <time>2026-04-30T00:45:46Z</time>
+    <name>pitfall 018</name>
+  </wpt>
+  <wpt lat="25.080036" lon="121.522993">
+    <ele>12.55</ele>
+    <time>2026-04-30T00:46:19Z</time>
+    <name>pitfall 019</name>
+  </wpt>
+  <wpt lat="25.079837" lon="121.524200">
+    <ele>13.09</ele>
+    <time>2026-04-30T00:46:41Z</time>
+    <name>pitfall 020</name>
+  </wpt>
+  <wpt lat="25.080537" lon="121.524119">
+    <ele>20.77</ele>
+    <time>2026-04-30T00:46:55Z</time>
+    <name>pitfall 021</name>
+  </wpt>
+  <wpt lat="25.081260" lon="121.524305">
+    <ele>18.67</ele>
+    <time>2026-04-30T00:47:10Z</time>
+    <name>pitfall 022</name>
+  </wpt>
+  <wpt lat="25.082650" lon="121.525193">
+    <ele>9.73</ele>
+    <time>2026-04-30T00:47:42Z</time>
+    <name>pitfall 023</name>
+  </wpt>
+  <wpt lat="25.083317" lon="121.525312">
+    <ele>10.22</ele>
+    <time>2026-04-30T00:47:56Z</time>
+    <name>pitfall 024</name>
+  </wpt>
+  <wpt lat="25.084342" lon="121.525304">
+    <ele>8.34</ele>
+    <time>2026-04-30T00:48:17Z</time>
+    <name>pitfall 025</name>
+  </wpt>
+  <wpt lat="25.085203" lon="121.525324">
+    <ele>4.49</ele>
+    <time>2026-04-30T00:48:34Z</time>
+    <name>pitfall 026</name>
+  </wpt>
+  <wpt lat="25.086625" lon="121.525945">
+    <ele>9.28</ele>
+    <time>2026-04-30T00:49:05Z</time>
+    <name>pitfall 027</name>
+  </wpt>
+  <wpt lat="25.087404" lon="121.526594">
+    <ele>11.54</ele>
+    <time>2026-04-30T00:49:25Z</time>
+    <name>pitfall 028</name>
+  </wpt>
+  <wpt lat="25.088179" lon="121.527101">
+    <ele>10.68</ele>
+    <time>2026-04-30T00:49:43Z</time>
+    <name>pitfall 029</name>
+  </wpt>
+  <wpt lat="25.088843" lon="121.527315">
+    <ele>11.57</ele>
+    <time>2026-04-30T00:49:57Z</time>
+    <name>pitfall 030</name>
+  </wpt>
+  <wpt lat="25.090424" lon="121.527239">
+    <ele>11.47</ele>
+    <time>2026-04-30T00:50:29Z</time>
+    <name>pitfall 031</name>
+  </wpt>
+  <wpt lat="25.091620" lon="121.526701">
+    <ele>10.81</ele>
+    <time>2026-04-30T00:50:55Z</time>
+    <name>pitfall 032</name>
+  </wpt>
+  <wpt lat="25.092336" lon="121.526435">
+    <ele>10.21</ele>
+    <time>2026-04-30T00:51:10Z</time>
+    <name>pitfall 033</name>
+  </wpt>
+  <wpt lat="25.093755" lon="121.526301">
+    <ele>8.9</ele>
+    <time>2026-04-30T00:51:39Z</time>
+    <name>pitfall 034</name>
+  </wpt>
+  <wpt lat="25.095164" lon="121.525637">
+    <ele>11.47</ele>
+    <time>2026-04-30T00:52:10Z</time>
+    <name>pitfall 035</name>
+  </wpt>
+  <wpt lat="25.095923" lon="121.525370">
+    <ele>11.35</ele>
+    <time>2026-04-30T00:52:26Z</time>
+    <name>pitfall 036</name>
+  </wpt>
+  <wpt lat="25.097462" lon="121.524757">
+    <ele>14.09</ele>
+    <time>2026-04-30T00:52:59Z</time>
+    <name>pitfall 037</name>
+  </wpt>
+  <wpt lat="25.098678" lon="121.524155">
+    <ele>10.1</ele>
+    <time>2026-04-30T00:53:26Z</time>
+    <name>pitfall 038</name>
+  </wpt>
+  <wpt lat="25.100254" lon="121.523593">
+    <ele>12.71</ele>
+    <time>2026-04-30T00:53:59Z</time>
+    <name>pitfall 039</name>
+  </wpt>
+  <wpt lat="25.101172" lon="121.523172">
+    <ele>11.31</ele>
+    <time>2026-04-30T00:54:19Z</time>
+    <name>pitfall 040</name>
+  </wpt>
+  <wpt lat="25.101834" lon="121.522981">
+    <ele>11.49</ele>
+    <time>2026-04-30T00:54:33Z</time>
+    <name>pitfall 041</name>
+  </wpt>
+  <wpt lat="25.102841" lon="121.522682">
+    <ele>12.9</ele>
+    <time>2026-04-30T00:54:54Z</time>
+    <name>pitfall 042</name>
+  </wpt>
+  <wpt lat="25.104782" lon="121.522344">
+    <ele>13.57</ele>
+    <time>2026-04-30T00:55:33Z</time>
+    <name>pitfall 043</name>
+  </wpt>
+  <wpt lat="25.105490" lon="121.523078">
+    <ele>11.63</ele>
+    <time>2026-04-30T00:55:52Z</time>
+    <name>pitfall 044</name>
+  </wpt>
+  <wpt lat="25.105995" lon="121.523874">
+    <ele>10.6</ele>
+    <time>2026-04-30T00:56:10Z</time>
+    <name>pitfall 045</name>
+  </wpt>
+  <wpt lat="25.106488" lon="121.524948">
+    <ele>10.06</ele>
+    <time>2026-04-30T00:56:32Z</time>
+    <name>pitfall 046</name>
+  </wpt>
+  <wpt lat="25.108726" lon="121.525313">
+    <ele>13.27</ele>
+    <time>2026-04-30T00:57:17Z</time>
+    <name>pitfall 047</name>
+  </wpt>
+  <wpt lat="25.110308" lon="121.525569">
+    <ele>14.28</ele>
+    <time>2026-04-30T00:57:49Z</time>
+    <name>pitfall 048</name>
+  </wpt>
+  <wpt lat="25.111209" lon="121.525770">
+    <ele>13.19</ele>
+    <time>2026-04-30T00:58:07Z</time>
+    <name>pitfall 049</name>
+  </wpt>
+  <wpt lat="25.112936" lon="121.526676">
+    <ele>14.83</ele>
+    <time>2026-04-30T00:58:45Z</time>
+    <name>pitfall 050</name>
+  </wpt>
+  <wpt lat="25.114489" lon="121.525648">
+    <ele>16.15</ele>
+    <time>2026-04-30T00:59:21Z</time>
+    <name>pitfall 051</name>
+  </wpt>
+  <wpt lat="25.115233" lon="121.525987">
+    <ele>18.67</ele>
+    <time>2026-04-30T00:59:37Z</time>
+    <name>pitfall 052</name>
+  </wpt>
+  <wpt lat="25.115434" lon="121.526734">
+    <ele>19.78</ele>
+    <time>2026-04-30T00:59:51Z</time>
+    <name>pitfall 053</name>
+  </wpt>
+  <wpt lat="25.116972" lon="121.526170">
+    <ele>19.57</ele>
+    <time>2026-04-30T01:00:23Z</time>
+    <name>pitfall 054</name>
+  </wpt>
+  <wpt lat="25.117847" lon="121.526042">
+    <ele>25.23</ele>
+    <time>2026-04-30T01:00:41Z</time>
+    <name>pitfall 055</name>
+  </wpt>
+  <wpt lat="25.118802" lon="121.526210">
+    <ele>31.15</ele>
+    <time>2026-04-30T01:01:00Z</time>
+    <name>pitfall 056</name>
+  </wpt>
+  <wpt lat="25.119939" lon="121.526445">
+    <ele>32</ele>
+    <time>2026-04-30T01:01:23Z</time>
+    <name>pitfall 057</name>
+  </wpt>
+  <wpt lat="25.122257" lon="121.527720">
+    <ele>41.58</ele>
+    <time>2026-04-30T01:02:15Z</time>
+    <name>pitfall 058</name>
+  </wpt>
+  <wpt lat="25.122974" lon="121.528911">
+    <ele>44.39</ele>
+    <time>2026-04-30T01:02:41Z</time>
+    <name>pitfall 059</name>
+  </wpt>
+  <wpt lat="25.123271" lon="121.529583">
+    <ele>46.78</ele>
+    <time>2026-04-30T01:02:55Z</time>
+    <name>pitfall 060</name>
+  </wpt>
+  <wpt lat="25.124325" lon="121.530264">
+    <ele>50.91</ele>
+    <time>2026-04-30T01:03:19Z</time>
+    <name>pitfall 061</name>
+  </wpt>
+  <wpt lat="25.125858" lon="121.531252">
+    <ele>62.75</ele>
+    <time>2026-04-30T01:03:55Z</time>
+    <name>pitfall 062</name>
+  </wpt>
+  <wpt lat="25.126358" lon="121.531801">
+    <ele>67.39</ele>
+    <time>2026-04-30T01:04:09Z</time>
+    <name>pitfall 063</name>
+  </wpt>
+  <wpt lat="25.127171" lon="121.532122">
+    <ele>70.92</ele>
+    <time>2026-04-30T01:04:26Z</time>
+    <name>pitfall 064</name>
+  </wpt>
+  <wpt lat="25.127995" lon="121.531752">
+    <ele>68.67</ele>
+    <time>2026-04-30T01:04:44Z</time>
+    <name>pitfall 065</name>
+  </wpt>
+  <wpt lat="25.129122" lon="121.530899">
+    <ele>87.35</ele>
+    <time>2026-04-30T01:05:11Z</time>
+    <name>pitfall 066</name>
+  </wpt>
+  <wpt lat="25.130045" lon="121.530862">
+    <ele>94.54</ele>
+    <time>2026-04-30T01:05:29Z</time>
+    <name>pitfall 067</name>
+  </wpt>
+  <wpt lat="25.130809" lon="121.530592">
+    <ele>104.7</ele>
+    <time>2026-04-30T01:05:45Z</time>
+    <name>pitfall 068</name>
+  </wpt>
+  <wpt lat="25.131256" lon="121.529841">
+    <ele>115.45</ele>
+    <time>2026-04-30T01:06:01Z</time>
+    <name>pitfall 069</name>
+  </wpt>
+  <wpt lat="25.132421" lon="121.528404">
+    <ele>120.99</ele>
+    <time>2026-04-30T01:06:36Z</time>
+    <name>pitfall 070</name>
+  </wpt>
+  <wpt lat="25.133264" lon="121.528568">
+    <ele>128.49</ele>
+    <time>2026-04-30T01:06:53Z</time>
+    <name>pitfall 071</name>
+  </wpt>
+  <wpt lat="25.134087" lon="121.528783">
+    <ele>135.49</ele>
+    <time>2026-04-30T01:07:10Z</time>
+    <name>pitfall 072</name>
+  </wpt>
+  <wpt lat="25.134817" lon="121.528726">
+    <ele>142.7</ele>
+    <time>2026-04-30T01:07:25Z</time>
+    <name>pitfall 073</name>
+  </wpt>
+  <wpt lat="25.137094" lon="121.528401">
+    <ele>165.78</ele>
+    <time>2026-04-30T01:08:11Z</time>
+    <name>pitfall 074</name>
+  </wpt>
+  <wpt lat="25.137793" lon="121.528211">
+    <ele>170.81</ele>
+    <time>2026-04-30T01:08:25Z</time>
+    <name>pitfall 075</name>
+  </wpt>
+  <wpt lat="25.138527" lon="121.528071">
+    <ele>181.22</ele>
+    <time>2026-04-30T01:08:40Z</time>
+    <name>pitfall 076</name>
+  </wpt>
+  <wpt lat="25.139400" lon="121.528230">
+    <ele>187.73</ele>
+    <time>2026-04-30T01:08:58Z</time>
+    <name>pitfall 077</name>
+  </wpt>
+  <wpt lat="25.141063" lon="121.527991">
+    <ele>199.55</ele>
+    <time>2026-04-30T01:09:32Z</time>
+    <name>pitfall 078</name>
+  </wpt>
+  <wpt lat="25.141832" lon="121.528423">
+    <ele>197.74</ele>
+    <time>2026-04-30T01:09:49Z</time>
+    <name>pitfall 079</name>
+  </wpt>
+  <wpt lat="25.142513" lon="121.527855">
+    <ele>204.82</ele>
+    <time>2026-04-30T01:10:06Z</time>
+    <name>pitfall 080</name>
+  </wpt>
+  <wpt lat="25.143024" lon="121.527323">
+    <ele>205.16</ele>
+    <time>2026-04-30T01:10:20Z</time>
+    <name>pitfall 081</name>
+  </wpt>
+  <wpt lat="25.144680" lon="121.527371">
+    <ele>213.66</ele>
+    <time>2026-04-30T01:10:53Z</time>
+    <name>pitfall 082</name>
+  </wpt>
+  <wpt lat="25.144980" lon="121.528487">
+    <ele>228.23</ele>
+    <time>2026-04-30T01:11:14Z</time>
+    <name>pitfall 083</name>
+  </wpt>
+  <wpt lat="25.145409" lon="121.529388">
+    <ele>231.69</ele>
+    <time>2026-04-30T01:11:32Z</time>
+    <name>pitfall 084</name>
+  </wpt>
+  <wpt lat="25.146096" lon="121.529710">
+    <ele>248.3</ele>
+    <time>2026-04-30T01:11:47Z</time>
+    <name>pitfall 085</name>
+  </wpt>
+  <wpt lat="25.146687" lon="121.529918">
+    <ele>259.2</ele>
+    <time>2026-04-30T01:11:59Z</time>
+    <name>pitfall 086</name>
+  </wpt>
+  <wpt lat="25.145890" lon="121.529041">
+    <ele>259.94</ele>
+    <time>2026-04-30T01:12:22Z</time>
+    <name>pitfall 087</name>
+  </wpt>
+  <wpt lat="25.146409" lon="121.528544">
+    <ele>274.84</ele>
+    <time>2026-04-30T01:12:36Z</time>
+    <name>pitfall 088</name>
+  </wpt>
+  <wpt lat="25.147296" lon="121.528591">
+    <ele>283.34</ele>
+    <time>2026-04-30T01:12:54Z</time>
+    <name>pitfall 089</name>
+  </wpt>
+  <wpt lat="25.148799" lon="121.528680">
+    <ele>282.61</ele>
+    <time>2026-04-30T01:13:24Z</time>
+    <name>pitfall 090</name>
+  </wpt>
+  <wpt lat="25.149581" lon="121.528925">
+    <ele>287.26</ele>
+    <time>2026-04-30T01:13:40Z</time>
+    <name>pitfall 091</name>
+  </wpt>
+  <wpt lat="25.150308" lon="121.529128">
+    <ele>296.47</ele>
+    <time>2026-04-30T01:13:55Z</time>
+    <name>pitfall 092</name>
+  </wpt>
+  <wpt lat="25.150808" lon="121.528581">
+    <ele>301.89</ele>
+    <time>2026-04-30T01:14:09Z</time>
+    <name>pitfall 093</name>
+  </wpt>
+  <wpt lat="25.150457" lon="121.526859">
+    <ele>294.81</ele>
+    <time>2026-04-30T01:14:41Z</time>
+    <name>pitfall 094</name>
+  </wpt>
+  <wpt lat="25.150419" lon="121.526056">
+    <ele>292.23</ele>
+    <time>2026-04-30T01:14:56Z</time>
+    <name>pitfall 095</name>
+  </wpt>
+  <wpt lat="25.151031" lon="121.526792">
+    <ele>312.72</ele>
+    <time>2026-04-30T01:15:14Z</time>
+    <name>pitfall 096</name>
+  </wpt>
+  <wpt lat="25.151289" lon="121.527650">
+    <ele>321.1</ele>
+    <time>2026-04-30T01:15:30Z</time>
+    <name>pitfall 097</name>
+  </wpt>
+  <wpt lat="25.152834" lon="121.527929">
+    <ele>343.66</ele>
+    <time>2026-04-30T01:16:01Z</time>
+    <name>pitfall 098</name>
+  </wpt>
+  <wpt lat="25.153821" lon="121.528316">
+    <ele>357.86</ele>
+    <time>2026-04-30T01:16:22Z</time>
+    <name>pitfall 099</name>
+  </wpt>
+  <wpt lat="25.154390" lon="121.528801">
+    <ele>367.93</ele>
+    <time>2026-04-30T01:16:36Z</time>
+    <name>pitfall 100</name>
+  </wpt>
+  <wpt lat="25.156185" lon="121.530118">
+    <ele>382.93</ele>
+    <time>2026-04-30T01:17:19Z</time>
+    <name>pitfall 101</name>
+  </wpt>
+  <wpt lat="25.157045" lon="121.530023">
+    <ele>394.39</ele>
+    <time>2026-04-30T01:17:36Z</time>
+    <name>pitfall 102</name>
+  </wpt>
+  <wpt lat="25.157713" lon="121.529653">
+    <ele>414.03</ele>
+    <time>2026-04-30T01:17:51Z</time>
+    <name>pitfall 103</name>
+  </wpt>
+  <wpt lat="25.157678" lon="121.530487">
+    <ele>397.46</ele>
+    <time>2026-04-30T01:18:06Z</time>
+    <name>pitfall 104</name>
+  </wpt>
+  <wpt lat="25.158816" lon="121.531520">
+    <ele>404.11</ele>
+    <time>2026-04-30T01:18:35Z</time>
+    <name>pitfall 105</name>
+  </wpt>
+  <wpt lat="25.159563" lon="121.531576">
+    <ele>416.75</ele>
+    <time>2026-04-30T01:18:50Z</time>
+    <name>pitfall 106</name>
+  </wpt>
+  <wpt lat="25.160012" lon="121.532243">
+    <ele>401.71</ele>
+    <time>2026-04-30T01:19:05Z</time>
+    <name>pitfall 107</name>
+  </wpt>
+  <wpt lat="25.160601" lon="121.532732">
+    <ele>400.02</ele>
+    <time>2026-04-30T01:19:20Z</time>
+    <name>pitfall 108</name>
+  </wpt>
+  <wpt lat="25.159636" lon="121.533723">
+    <ele>386.07</ele>
+    <time>2026-04-30T01:19:46Z</time>
+    <name>pitfall 109</name>
+  </wpt>
+  <wpt lat="25.159228" lon="121.534388">
+    <ele>391.44</ele>
+    <time>2026-04-30T01:20:01Z</time>
+    <name>pitfall 110</name>
+  </wpt>
+  <wpt lat="25.159752" lon="121.534990">
+    <ele>407.49</ele>
+    <time>2026-04-30T01:20:16Z</time>
+    <name>pitfall 111</name>
+  </wpt>
+  <wpt lat="25.160153" lon="121.534390">
+    <ele>423.83</ele>
+    <time>2026-04-30T01:20:30Z</time>
+    <name>pitfall 112</name>
+  </wpt>
+  <wpt lat="25.161511" lon="121.534470">
+    <ele>470.86</ele>
+    <time>2026-04-30T01:20:57Z</time>
+    <name>pitfall 113</name>
+  </wpt>
+  <wpt lat="25.162173" lon="121.534899">
+    <ele>493.01</ele>
+    <time>2026-04-30T01:21:12Z</time>
+    <name>pitfall 114</name>
+  </wpt>
+  <wpt lat="25.162861" lon="121.535316">
+    <ele>512.07</ele>
+    <time>2026-04-30T01:21:28Z</time>
+    <name>pitfall 115</name>
+  </wpt>
+  <wpt lat="25.163245" lon="121.535955">
+    <ele>534.94</ele>
+    <time>2026-04-30T01:21:42Z</time>
+    <name>pitfall 116</name>
+  </wpt>
+  <wpt lat="25.164770" lon="121.535311">
+    <ele>557.16</ele>
+    <time>2026-04-30T01:22:15Z</time>
+    <name>pitfall 117</name>
+  </wpt>
+  <wpt lat="25.165385" lon="121.534816">
+    <ele>572.23</ele>
+    <time>2026-04-30T01:22:30Z</time>
+    <name>pitfall 118</name>
+  </wpt>
+  <wpt lat="25.165527" lon="121.535618">
+    <ele>578.57</ele>
+    <time>2026-04-30T01:22:45Z</time>
+    <name>pitfall 119</name>
+  </wpt>
+  <wpt lat="25.166008" lon="121.534969">
+    <ele>590.24</ele>
+    <time>2026-04-30T01:23:00Z</time>
+    <name>pitfall 120</name>
+  </wpt>
+  <wpt lat="25.166640" lon="121.534800">
+    <ele>607.82</ele>
+    <time>2026-04-30T01:23:13Z</time>
+    <name>pitfall 121</name>
+  </wpt>
+  <wpt lat="25.167195" lon="121.534355">
+    <ele>617.05</ele>
+    <time>2026-04-30T01:23:27Z</time>
+    <name>pitfall 122</name>
+  </wpt>
+  <wpt lat="25.167797" lon="121.533952">
+    <ele>617.48</ele>
+    <time>2026-04-30T01:23:41Z</time>
+    <name>pitfall 123</name>
+  </wpt>
+  <wpt lat="25.168460" lon="121.534157">
+    <ele>631.82</ele>
+    <time>2026-04-30T01:23:55Z</time>
+    <name>pitfall 124</name>
+  </wpt>
+  <wpt lat="25.169521" lon="121.535130">
+    <ele>653.42</ele>
+    <time>2026-04-30T01:24:23Z</time>
+    <name>pitfall 125</name>
+  </wpt>
+  <wpt lat="25.168952" lon="121.535776">
+    <ele>658.26</ele>
+    <time>2026-04-30T01:24:39Z</time>
+    <name>pitfall 126</name>
+  </wpt>
+  <wpt lat="25.169052" lon="121.536559">
+    <ele>662.67</ele>
+    <time>2026-04-30T01:24:53Z</time>
+    <name>pitfall 127</name>
+  </wpt>
+  <wpt lat="25.169474" lon="121.537202">
+    <ele>669.58</ele>
+    <time>2026-04-30T01:25:07Z</time>
+    <name>pitfall 128</name>
+  </wpt>
+  <wpt lat="25.170518" lon="121.538599">
+    <ele>669.54</ele>
+    <time>2026-04-30T01:25:40Z</time>
+    <name>pitfall 129</name>
+  </wpt>
+  <wpt lat="25.171256" lon="121.538550">
+    <ele>679.84</ele>
+    <time>2026-04-30T01:25:55Z</time>
+    <name>pitfall 130</name>
+  </wpt>
+  <wpt lat="25.172034" lon="121.538597">
+    <ele>685.72</ele>
+    <time>2026-04-30T01:26:11Z</time>
+    <name>pitfall 131</name>
+  </wpt>
+  <wpt lat="25.173087" lon="121.538612">
+    <ele>695.68</ele>
+    <time>2026-04-30T01:26:32Z</time>
+    <name>pitfall 132</name>
+  </wpt>
+  <wpt lat="25.174918" lon="121.538599">
+    <ele>694.49</ele>
+    <time>2026-04-30T01:27:09Z</time>
+    <name>pitfall 133</name>
+  </wpt>
+  <wpt lat="25.175703" lon="121.538779">
+    <ele>694.2</ele>
+    <time>2026-04-30T01:27:25Z</time>
+    <name>pitfall 134</name>
+  </wpt>
+  <wpt lat="25.176407" lon="121.539554">
+    <ele>682.88</ele>
+    <time>2026-04-30T01:27:45Z</time>
+    <name>pitfall 135</name>
+  </wpt>
+  <wpt lat="25.176589" lon="121.540321">
+    <ele>685.34</ele>
+    <time>2026-04-30T01:27:59Z</time>
+    <name>pitfall 136</name>
+  </wpt>
+  <wpt lat="25.176744" lon="121.541811">
+    <ele>697.57</ele>
+    <time>2026-04-30T01:28:26Z</time>
+    <name>pitfall 137</name>
+  </wpt>
+  <wpt lat="25.176399" lon="121.542477">
+    <ele>705.68</ele>
+    <time>2026-04-30T01:28:40Z</time>
+    <name>pitfall 138</name>
+  </wpt>
+  <wpt lat="25.175959" lon="121.541870">
+    <ele>711.71</ele>
+    <time>2026-04-30T01:28:54Z</time>
+    <name>pitfall 139</name>
+  </wpt>
+  <wpt lat="25.175686" lon="121.542744">
+    <ele>721.44</ele>
+    <time>2026-04-30T01:29:11Z</time>
+    <name>pitfall 140</name>
+  </wpt>
+  <wpt lat="25.176146" lon="121.544375">
+    <ele>725.13</ele>
+    <time>2026-04-30T01:29:42Z</time>
+    <name>pitfall 141</name>
+  </wpt>
+  <wpt lat="25.176865" lon="121.544247">
+    <ele>719.55</ele>
+    <time>2026-04-30T01:29:57Z</time>
+    <name>pitfall 142</name>
+  </wpt>
+  <wpt lat="25.178320" lon="121.545027">
+    <ele>743.76</ele>
+    <time>2026-04-30T01:30:29Z</time>
+    <name>pitfall 143</name>
+  </wpt>
+  <wpt lat="25.178841" lon="121.544471">
+    <ele>744.67</ele>
+    <time>2026-04-30T01:30:43Z</time>
+    <name>pitfall 144</name>
+  </wpt>
+  <wpt lat="25.179727" lon="121.542702">
+    <ele>755.55</ele>
+    <time>2026-04-30T01:31:20Z</time>
+    <name>pitfall 145</name>
+  </wpt>
+  <wpt lat="25.179729" lon="121.543657">
+    <ele>772.47</ele>
+    <time>2026-04-30T01:31:37Z</time>
+    <name>pitfall 146</name>
+  </wpt>
+  <wpt lat="25.180165" lon="121.542876">
+    <ele>781.45</ele>
+    <time>2026-04-30T01:31:54Z</time>
+    <name>pitfall 147</name>
+  </wpt>
+  <wpt lat="25.180544" lon="121.541990">
+    <ele>779.23</ele>
+    <time>2026-04-30T01:32:12Z</time>
+    <name>pitfall 148</name>
+  </wpt>
+  <wpt lat="25.181176" lon="121.540515">
+    <ele>798.09</ele>
+    <time>2026-04-30T01:32:42Z</time>
+    <name>pitfall 149</name>
+  </wpt>
+  <wpt lat="25.181451" lon="121.540107">
+    <ele>815.41</ele>
+    <time>2026-04-30T01:32:51Z</time>
+    <name>pitfall 150</name>
+  </wpt>
+</gpx>

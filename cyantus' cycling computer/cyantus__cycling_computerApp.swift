@@ -10,9 +10,15 @@ import SwiftData
 
 @main
 struct cyantus__cycling_computerApp: App {
+    init() {
+        AppTheme.configureAppearance()
+    }
+
     var sharedModelContainer: ModelContainer = {
         let schema = Schema([
-            Item.self,
+            BikePart.self,
+            RideSession.self,
+            UtilityTimer.self,
         ])
         let modelConfiguration = ModelConfiguration(schema: schema, isStoredInMemoryOnly: false)
 
@@ -25,7 +31,8 @@ struct cyantus__cycling_computerApp: App {
 
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            MainTabView()
+                .preferredColorScheme(.dark)
         }
         .modelContainer(sharedModelContainer)
     }

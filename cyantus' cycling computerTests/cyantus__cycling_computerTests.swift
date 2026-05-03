@@ -10,10 +10,16 @@ import Testing
 
 struct cyantus__cycling_computerTests {
 
-    @Test func example() async throws {
-        // Write your test here and use APIs like `#expect(...)` to check expected conditions.
-        // Swift Testing Documentation
-        // https://developer.apple.com/documentation/testing
+    @Test func windLogicClassifiesTailwindHeadwindAndCrosswind() async throws {
+        #expect(WindLogic.condition(course: 10, windDirection: 20) == .tailwind)
+        #expect(WindLogic.condition(course: 0, windDirection: 180) == .headwind)
+        #expect(WindLogic.condition(course: 0, windDirection: 90) == .crosswind)
+        #expect(WindLogic.condition(course: nil, windDirection: 90) == .unknown)
+    }
+
+    @Test func windLogicNormalizesAcrossZeroDegrees() async throws {
+        #expect(WindLogic.angleDifference(course: 350, windDirection: 10) == 20)
+        #expect(WindLogic.angleDifference(course: -10, windDirection: 10) == 20)
     }
 
 }
